@@ -1,0 +1,33 @@
+:root {
+    --bg:#f6f7fb;
+    --texto: #090a09f3;
+    --surface: #ffffff;
+}
+
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: var(--bg);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+.container {
+    width: min(100% -  2rem);
+}
+
+header {
+    background: var(--surface);
+    border-bottom: 1px solid #e6e8ee;
+}
+
+header div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#logo {
+    font-weight: 800;
+    text-decoration: none;
+    color: var(--texto);
+}
